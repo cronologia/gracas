@@ -160,6 +160,7 @@
   },
   "events": [
     {
+      "id": "birth-of-catherine-laboure",
       "year": 1806,
       "date": "1806-05-02",
       "dateVerified": true,
@@ -172,6 +173,7 @@
       ]
     },
     {
+      "id": "catherine-laboure-enters-the-seminary",
       "year": 1830,
       "date": "1830-04-21",
       "dateVerified": false,
@@ -187,6 +189,7 @@
       ]
     },
     {
+      "id": "relics-of-st-vincent-de-paul-are-translated",
       "year": 1830,
       "date": "1830-04-25",
       "dateVerified": true,
@@ -200,6 +203,7 @@
       ]
     },
     {
+      "id": "first-reported-apparition",
       "year": 1830,
       "date": "1830-07-18",
       "dateVerified": true,
@@ -212,6 +216,7 @@
       ]
     },
     {
+      "id": "july-revolution",
       "year": 1830,
       "date": "1830-07-27",
       "dateVerified": true,
@@ -225,6 +230,7 @@
       ]
     },
     {
+      "id": "second-reported-apparition-the-medal-vision",
       "year": 1830,
       "date": "1830-11-27",
       "dateVerified": true,
@@ -237,6 +243,7 @@
       ]
     },
     {
+      "id": "third-reported-apparition-december-1830",
       "year": 1830,
       "date": "1830-12",
       "dateVerified": false,
@@ -250,6 +257,7 @@
       ]
     },
     {
+      "id": "catherine-laboure-takes-her-vows",
       "year": 1831,
       "date": "1831-01-30",
       "dateVerified": false,
@@ -284,6 +292,7 @@
       ]
     },
     {
+      "id": "notre-dame-and-the-archbishopric-are-devastated",
       "year": 1831,
       "date": "1831-02-14",
       "dateVerified": true,
@@ -296,6 +305,7 @@
       ]
     },
     {
+      "id": "cholera-reaches-paris",
       "year": 1832,
       "date": "1832-03-26",
       "dateVerified": true,
@@ -309,6 +319,7 @@
       ]
     },
     {
+      "id": "first-medals-struck-and-distributed-amid",
       "year": 1832,
       "date": "1832-06",
       "dateVerified": true,
@@ -326,6 +337,7 @@
       ]
     },
     {
+      "id": "aladel-prints-the-first-collection-of-the-graces",
       "year": 1834,
       "date": "1834-08",
       "dateVerified": false,
@@ -339,6 +351,7 @@
       ]
     },
     {
+      "id": "mass-diffusion",
       "year": 1835,
       "date": "1835",
       "dateVerified": false,
@@ -353,6 +366,7 @@
       ]
     },
     {
+      "id": "canonical-inquiry-of-the-archdiocese-of-paris",
       "year": 1836,
       "date": "1836-02-16",
       "dateVerified": true,
@@ -371,6 +385,7 @@
       ]
     },
     {
+      "id": "reported-conversion-of-alphonse-ratisbonne",
       "year": 1842,
       "date": "1842-01-20",
       "dateVerified": true,
@@ -383,6 +398,7 @@
       ]
     },
     {
+      "id": "roman-canonical-inquiry-rules-on-the-ratisbonne",
       "year": 1842,
       "date": "1842-06-03",
       "dateVerified": true,
@@ -395,6 +411,7 @@
       ]
     },
     {
+      "id": "chapel-is-enlarged-for-the-crowds",
       "year": 1849,
       "date": "1849",
       "dateVerified": false,
@@ -407,6 +424,7 @@
       ]
     },
     {
+      "id": "death-of-catherine-laboure",
       "year": 1876,
       "date": "1876-12-31",
       "dateVerified": true,
@@ -420,6 +438,7 @@
       ]
     },
     {
+      "id": "leo-xiii-institutes-the-feast-of-the-miraculous",
       "year": 1894,
       "date": "1894-07-23",
       "dateVerified": true,
@@ -432,6 +451,7 @@
       ]
     },
     {
+      "id": "leo-xiii-grants-a-canonical-coronation",
       "year": 1897,
       "date": "1897",
       "dateVerified": false,
@@ -444,6 +464,7 @@
       ]
     },
     {
+      "id": "centenary-rebuilding-of-the-chapel",
       "year": 1930,
       "date": "1930",
       "dateVerified": false,
@@ -456,6 +477,7 @@
       ]
     },
     {
+      "id": "body-is-exhumed-and-reported-found-intact",
       "year": 1933,
       "date": "1933-03-21",
       "dateVerified": false,
@@ -471,6 +493,7 @@
       ]
     },
     {
+      "id": "beatification-of-catherine-laboure",
       "year": 1933,
       "date": "1933-05-28",
       "dateVerified": true,
@@ -484,6 +507,7 @@
       ]
     },
     {
+      "id": "canonization-of-catherine-laboure-by-pius-xii",
       "year": 1947,
       "date": "1947-07-27",
       "dateVerified": true,
@@ -496,6 +520,7 @@
       ]
     },
     {
+      "id": "visitor-counts-for-the-chapel-as-published",
       "year": 2017,
       "date": "2017",
       "dateVerified": true,
@@ -510,6 +535,7 @@
   ],
   "figures": [
     {
+      "id": "catherine-laboure",
       "name": "Catherine Labouré",
       "role": "Daughter of Charity; the reported seer of the 1830 rue du Bac apparitions. Remained publicly anonymous as the seer during her lifetime, serving the elderly poor at Reuilly for more than forty years; beatified 1933, canonized 1947.",
       "dates": "1806–1876",
@@ -521,6 +547,7 @@
       ]
     },
     {
+      "id": "jean-marie-aladel-cm",
       "name": "Jean-Marie Aladel CM",
       "role": "Vincentian priest, Catherine Labouré's confessor and spiritual director — the channel through which her account reached Church authorities; obtained Archbishop de Quélen's authorization and commissioned the medal from the goldsmith Vachette.",
       "dates": "1800–1865",
@@ -531,6 +558,7 @@
       ]
     },
     {
+      "id": "hyacinthe-louis-de-quelen",
       "name": "Hyacinthe-Louis de Quélen",
       "role": "Archbishop of Paris (1821–1839). Authorized the striking of the medal (1832) and ordered the diocesan canonical inquiry of 1836; per the account used here he pronounced no formal judgment before his death in 1839.",
       "dates": "1778–1839",
@@ -542,6 +570,7 @@
       ]
     },
     {
+      "id": "pierre-quentin",
       "name": "Pierre Quentin",
       "role": "Vicar-General and promoter of the diocese of Paris. Directed the 1836 diocesan inquiry through at least nineteen sittings and concluded, in his report to the archbishop, in the medal's favour.",
       "country": "France",
@@ -552,6 +581,7 @@
       "dates": "1766–1847"
     },
     {
+      "id": "adrien-vachette",
       "name": "Adrien Vachette",
       "role": "Paris goldsmith who received the order for the first medals in May 1832 and struck them from June 1832; his firm's sales figures document the medal's mass diffusion.",
       "dates": "1753–1839",
@@ -561,6 +591,7 @@
       ]
     },
     {
+      "id": "alphonse-ratisbonne",
       "name": "Alphonse Ratisbonne",
       "role": "French Jewish banker's son whose reported vision and instantaneous conversion at Sant'Andrea delle Fratte, Rome (20 January 1842) while wearing the medal was declared a miracle by the tribunal of the Cardinal Vicar in June 1842; later a Catholic priest.",
       "dates": "1814–1884",
@@ -570,6 +601,7 @@
       ]
     },
     {
+      "id": "costantino-patrizi-naro",
       "name": "Costantino Patrizi Naro",
       "role": "Cardinal Vicar of Rome under Gregory XVI; baptized Ratisbonne (31 January 1842) and signed the decree of 3 June 1842 declaring his conversion a miracle wrought through Mary's intercession.",
       "dates": "1798–1876",
@@ -665,6 +697,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "chapelle-apparitions",
