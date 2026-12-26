@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://www.miraclehunter.com/marian_apparitions/approved_apparitions/rome1842/index.html": {
       "refId": "miraclehunter-ratisbonne",
@@ -50,6 +50,12 @@
       "timestamp": "20260311062452",
       "checkedAt": "2026-08-10"
     },
+    "https://fr.wikipedia.org/wiki/Catherine_Labour%C3%A9": {
+      "refId": "frwiki-laboure",
+      "archiveUrl": "https://web.archive.org/web/20260905145721/https://fr.wikipedia.org/wiki/Catherine_Labour%C3%A9",
+      "timestamp": "20260905145721",
+      "checkedAt": "2026-12-26"
+    },
     "https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame-de-la-M%C3%A9daille-Miraculeuse_de_Paris": {
       "refId": "frwiki-chapelle",
       "archiveUrl": "https://web.archive.org/web/20251106161557/https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame-de-la-M%C3%A9daille-Miraculeuse_de_Paris",
@@ -61,6 +67,12 @@
       "archiveUrl": "https://web.archive.org/web/20260102110349/https://fr.wikipedia.org/wiki/M%C3%A9daille_miraculeuse",
       "timestamp": "20260102110349",
       "checkedAt": "2026-08-10"
+    },
+    "https://ojs.academicon.pl/np/article/download/9283/9754/27379": {
+      "refId": "lipinski-2024",
+      "archiveUrl": "https://web.archive.org/web/20260916223937/https://ojs.academicon.pl/np/article/download/9283/9754/27379",
+      "timestamp": "20260916223937",
+      "checkedAt": "2026-12-26"
     },
     "https://www.19thc-artworldwide.org/summer12/joyce-polistena-the-image-of-mary-of-the-miraculous-medal": {
       "refId": "polistena-2012",
@@ -116,6 +128,18 @@
       "timestamp": "20260810080625",
       "checkedAt": "2026-08-24"
     },
+    "https://www.ewtn.com/catholicism/library/saint-catherine-laboure-of-the-miraculous-medal-5307": {
+      "refId": "dirvin-1958",
+      "archiveUrl": "https://web.archive.org/web/20260122225154/https://www.ewtn.com/catholicism/library/saint-catherine-laboure-of-the-miraculous-medal-5307",
+      "timestamp": "20260122225154",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.gutenberg.org/cache/epub/44231/pg44231.txt": {
+      "refId": "aladel-1880",
+      "archiveUrl": "https://web.archive.org/web/20251228060957/https://www.gutenberg.org/cache/epub/44231/pg44231.txt",
+      "timestamp": "20251228060957",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.kofpb.org/2023/11/27/the-miraculous-medal-a-short-catechism/": {
       "refId": "kofpb-catechism",
       "archiveUrl": "https://web.archive.org/web/20251003231218/https://www.kofpb.org/2023/11/27/the-miraculous-medal-a-short-catechism/",
@@ -133,6 +157,18 @@
       "archiveUrl": "https://web.archive.org/web/20260107190910/https://www.persee.fr/doc/rhef_0300-9505_1964_num_50_147_1733",
       "timestamp": "20260107190910",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf": {
+      "refId": "aas-25-1933",
+      "archiveUrl": "https://web.archive.org/web/20261006002233/https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf",
+      "timestamp": "20261006002233",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.vatican.va/archive/aas/documents/AAS-39-1947-ocr.pdf": {
+      "refId": "aas-39-1947",
+      "archiveUrl": "https://web.archive.org/web/20260926002733/https://www.vatican.va/archive/aas/documents/AAS-39-1947-ocr.pdf",
+      "timestamp": "20260926002733",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/content/pius-xii/fr/speeches/1947/documents/hf_p-xii_spe_19470728_beata-caterina-laboure.html": {
       "refId": "vatican-pius12-1947",

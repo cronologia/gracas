@@ -21,7 +21,7 @@ is not asserting it** — this is a finding aid (see core skill `sourcing-rules`
   (baptismal name) in biographies; religious spelling variants: Laboure, Labouré.
 - Jean-Marie Aladel — "Père Aladel", "M. Aladel", Aladel CM.
 - Hyacinthe-Louis de Quélen — also "Mgr de Quélen", "Archbishop de Quelen" (unaccented).
-- Quentin — "M. Quentin", Vicar-General / vicaire général, promoter of the 1836 inquiry.
+- Pierre Quentin (1766–1847) — "M. Quentin", Vicar-General / vicaire général, promoter of the 1836 inquiry.
 - Adrien Vachette — "Adrien-Jean-Maximilien Vachette", goldsmith / orfèvre.
 - Alphonse Ratisbonne — "Marie-Alphonse Ratisbonne" (baptismal), "Alfonso Ratisbona" (it/es).
 - Costantino Patrizi — "Cardinal Patrizi", "Patrizi Naro", Cardinal Vicar / cardinale vicario.

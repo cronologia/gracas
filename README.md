@@ -14,8 +14,8 @@ reported what and when, and what Church authorities ruled and when, citing the
 ruling document — it never asserts the supernatural claim as fact, and never
 denies it either. Church-approval status is a first-class field: approval here
 attached primarily to the medal, the 1894 feast and the seer's canonization,
-and the sources disagree about exactly what the 1836 Paris inquiry concluded —
-the dataset records the disagreement instead of resolving it.
+and the 1836 Paris inquiry ended in a favourable report by its promoter on which
+the archbishop never ruled — the dataset keeps the report and the missing ruling apart.
 
 ## How it works
 
