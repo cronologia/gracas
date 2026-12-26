@@ -6,8 +6,8 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/gracas/",
-    "lastUpdated": "2026-08-06",
-    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparitions are recorded as REPORTED events: the dataset states who reported what and when, and what Church authorities ruled and when — it never asserts the supernatural claim as fact. Events around 1830 that are not part of the account — the July Revolution, the sacking of the archbishopric, the 1832 cholera epidemic, the state of the Vincentian houses — are CONTEXT for the Paris this happened in, and are offered neither as explanation nor as corroboration. Reported graces are handled the same way: the datable thing is the ACCOUNT, that a cure or conversion was reported and printed, by whom and when — Aladel's pamphlet of 1834 above all — or the RECOGNITION ACT, of which there is one here, Cardinal Patrizi's decree of 3 June 1842 on a different event in Rome. No cure is recorded as having happened; the reported incorruption of the body in 1933 is recorded as what witnesses reported, not as a finding. 'Miraculous' is the name Parisians gave the medal, recorded as a popular attribution and never adopted as this dataset's own. Diffusion and attendance figures are attributed to whoever publishes them and left unreconciled where they disagree. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome."
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparitions are recorded as REPORTED events: the dataset states who reported what and when, and what Church authorities ruled and when — it never asserts the supernatural claim as fact. Events around 1830 that are not part of the account — the July Revolution, the sacking of the archbishopric, the 1832 cholera epidemic, the state of the Vincentian houses — are CONTEXT for the Paris this happened in, and are offered neither as explanation nor as corroboration. Reported graces are handled the same way: the datable thing is the ACCOUNT, that a cure or conversion was reported and printed, by whom and when — Aladel's pamphlet of 1834 above all — or the RECOGNITION ACT: here, Cardinal Patrizi's decree of 3 June 1842 on a different event in Rome, and the miracles Rome approved in Catherine Labouré's own cause in 1933 and 1946, which concern her intercession and not the medal. No cure is recorded as having happened; the reported incorruption of the body in 1933 is recorded as what witnesses reported, not as a finding. 'Miraculous' is the name Parisians gave the medal, recorded as a popular attribution and never adopted as this dataset's own. Diffusion and attendance figures are attributed to whoever publishes them and left unreconciled where they disagree. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome."
   },
   "facts": [
     {
@@ -20,21 +20,26 @@
     },
     {
       "label": "Attestation chain",
-      "value": "The account of the apparitions rests on Catherine Labouré's testimony as relayed by her confessor Jean-Marie Aladel CM, and on her own later written accounts. She remained publicly anonymous as the seer during her lifetime and refused to appear before the 1836 diocesan inquiry; her identity became generally known only around her death in 1876.",
+      "value": "The account of the apparitions rests on Catherine Labouré's testimony as relayed by her confessor Jean-Marie Aladel CM, and on her own later written accounts. She remained publicly anonymous as the seer during her lifetime and was not heard by the 1836 diocesan inquiry; the sources differ on whether she or Aladel refused (see the 1836 event). Her identity became generally known only around her death in 1876.",
       "sources": [
         "wiki-fr-rue-du-bac",
         "chapelle-catherine",
-        "kofpb-catechism"
+        "kofpb-catechism",
+        "aladel-1880",
+        "lipinski-2024",
+        "frwiki-medaille"
       ]
     },
     {
       "label": "Church approval status",
-      "value": "Approval attached primarily to the medal and its cult, not to a formal declaratory sentence on the apparitions: Archbishop de Quélen of Paris authorized the medal (struck June 1832); his 1836 diocesan inquiry gathered favorable evidence; Leo XIII instituted a liturgical feast (27 November) in 1894; Pius XII canonized Catherine Labouré in 1947. The French Wikipedia synthesis notes the apparitions were never declared authentic at the close of a completed canonical trial, while devotional accounts state the 1836 inquiry pronounced the medal of supernatural origin — this dataset records both readings (see the 1836 event).",
+      "value": "Approval attached primarily to the medal and its cult, not to a formal declaratory sentence on the apparitions: Archbishop de Quélen of Paris authorized the medal (struck June 1832); his 1836 diocesan inquiry ended in a favourable report by its promoter, on which the archbishop pronounced no judgment; Leo XIII instituted a liturgical feast (27 November) in 1894; Pius XII canonized Catherine Labouré in 1947. The French Wikipedia synthesis notes the apparitions were never declared authentic at the close of a completed canonical trial, while some devotional accounts present the promoter's report as if the inquiry had pronounced the medal of supernatural origin (see the 1836 event).",
       "sources": [
         "wiki-fr-rue-du-bac",
         "kofpb-catechism",
         "amm-story",
-        "cath-enc-1911"
+        "cath-enc-1911",
+        "aladel-1880",
+        "lipinski-2024"
       ]
     },
     {
@@ -53,16 +58,19 @@
     },
     {
       "label": "Reported graces",
-      "value": "Cures and conversions were claimed for the medal from the beginning, and they are what carried it: Aladel's pamphlet of August 1834 put them into print, anonymously, and Parisians renamed the medal 'miraculous' on the strength of them. This dataset records the CLAIMING — who reported, who printed, and when — and never that a cure happened. Exactly one recognition act is on this record, and it belongs to a different event in a different city: Cardinal Patrizi's decree of 3 June 1842 on the conversion of Alphonse Ratisbonne at Rome. No cure attributed to the medal at Paris carries a Church judgment of its own, and none is asserted here.",
+      "value": "Cures and conversions were claimed for the medal from the beginning, and they are what carried it: Aladel's pamphlet of August 1834 put them into print, anonymously, and Parisians renamed the medal 'miraculous' on the strength of them. This dataset records the CLAIMING — who reported, who printed, and when — and never that a cure happened. Rome's recognition acts on this record are about other things. Cardinal Patrizi's decree of 3 June 1842 concerns the conversion of Alphonse Ratisbonne at Rome. The miracles approved in Catherine Labouré's cause — two cures on 13 February 1933, and further miracles on 26 May 1946 — are credited to her intercession, not to the medal. At Paris, the 1880 edition of Aladel's book says the promoter of the 1836 inquiry examined nine reported conversions and cures and found them true, but the archbishop pronounced no judgment; no cure is asserted here.",
       "sources": [
         "aladel-notice-1834",
         "chapelle-medaille",
-        "miraclehunter-ratisbonne"
+        "miraclehunter-ratisbonne",
+        "aladel-1880",
+        "aas-25-1933",
+        "aas-39-1947"
       ]
     },
     {
       "label": "Diffusion and attendance, as counted",
-      "value": "The numbers in this dataset are always somebody's numbers. Medal diffusion: over 500,000 by 1834 and over a million by 1835 per the chapel's own account; over ten million within seven years and a thousand million by 1876 per the historian Yves Chiron as cited by the French Wikipedia; some twenty million in 1837 alone per Polistena's study. Chapel attendance: close to two million a year in a 2017 Paris tourism observatory survey, about three million for 2025 per the French Wikipedia. Nothing here is reconciled, because the counters do not reconcile it.",
+      "value": "The numbers in this dataset are always somebody's numbers. Medal diffusion: over 500,000 in 1834, over a million in 1835 and an estimated thousand million by 1876 per the chapel's own account; over ten million within seven years and, again, a thousand million by 1876 per the historian Yves Chiron as cited by the French Wikipedia; some twenty million in 1837 alone per Polistena's study. Chapel attendance: close to two million a year in a 2017 Paris tourism observatory survey, about three million for 2025 per the French Wikipedia. Nothing here is reconciled, because the counters do not reconcile it.",
       "sources": [
         "chapelle-medaille",
         "frwiki-medaille",
@@ -91,14 +99,16 @@
       },
       {
         "label": "Diocesan inquiry of the archdiocese of Paris",
-        "when": "1836 — opened 16 February (date unverified), some nineteen sittings to July; lapsed 1839",
+        "when": "1836 — opened 16 February, at least nineteen sittings to July; no judgment, and lapsed in 1839",
         "who": "Archbishop Hyacinthe-Louis de Quélen, through Vicar-General Quentin as promoter",
         "status": "inconclusive",
-        "outcome": "What this inquiry examined was the medal, its diffusion and the credibility of an account it could not hear at first hand — not the supernatural character of the apparitions, and it never publicly identified the seer. Per the detailed account used here it admitted five classes of proof: Catherine Labouré's trustworthiness (attested through Fr Aladel, since she refused to appear before the promoter and stayed anonymous), her director's prudence, the theological soundness of the reported vision, the medal's extraordinary circulation, and documented cures and conversions. The findings were favourable, but no judgment followed — 'the ecclesiastical authority did not pronounce judgment; we know not why the inquiry did not receive the sanction to which it apparently led' — and the proceedings were abandoned at de Quélen's death in 1839. The Association of the Miraculous Medal, a Vincentian devotional body, characterises the outcome far more strongly: 'a canonical inquiry undertaken in Paris declared that the medal was of supernatural origin, and that the wonders worked through it were genuine'. That is the association's wording, from a source labelled here as sympathetic, and no decree is produced for it; this rung records what the inquiry examined and that it issued no verdict, and leaves the stronger reading attributed to the body that makes it. Two accounts of how that inquiry ended are in circulation and they do not agree. The detailed nineteenth-century narrative used here says no judgment followed at all. The English Wikipedia article says the opposite — that the court \"extolled her character and virtue\", \"placed wholehearted credence in her visions\", and reached \"two important conclusions: that the Medal was of supernatural origin, and that the wonders worked through it were genuine\". Note what even the stronger version does and does not say: its object is the MEDAL and the wonders worked through it, not the apparitions, and the same article nowhere states that the apparitions were approved. The disagreement is over whether conclusions were issued at all; it is recorded and not resolved, and settling it needs the proceedings themselves, which the sources say were lost or never published and which the diocesan archives of Paris would hold if anything does.",
+        "outcome": "The object was the medal: the record is titled an inquiry into the origin and the effects of the medal called miraculous. It went into the reported vision as the medal's origin, but at second hand, through Fr Aladel, because Catherine Labouré was not heard. Two things that are often run together then happened. The promoter reported in its favour. The 1880 edition of Aladel's book lists five kinds of proof he admitted: her character, her director's prudence, the soundness of the reported vision, the medal's circulation, and cures and conversions, several of them attested by witnesses. It gives as his 'formal conclusion, in the report addressed to the Archbishop', that 'the Miraculous Medal must be of divine origin'. The French Wikipedia quotes conclusions dated 13 July 1836, which offer the opinion that the vision could not have been purely imaginary. The archbishop did not rule. The same 1880 text goes on: 'the ecclesiastical authority did not pronounce judgment; we know not why the inquiry did not receive the sanction to which it apparently led'. It says de Quélen's death in 1839 caused all proceedings to be abandoned. A 2024 article that works from the manuscript quotes the historian René Laurentin to the same effect: no canonical decision was taken in Paris. What de Quélen did issue, in December 1836, was a circular urging the faithful to wear the medal, which, Laurentin notes, says nothing of an apparition. Later devotional accounts turn the promoter's conclusion into a verdict. The Association of the Miraculous Medal writes that the inquiry 'declared that the medal was of supernatural origin, and that the wonders worked through it were genuine'. Joseph Dirvin's biography, which the English Wikipedia quotes, says the same of 'the court'. Neither cites a ruling by the archbishop. The record survives. The 1880 edition says 'We still possess the verbal process of this inquiry', and the 2024 article cites the manuscript in the archives of the Daughters of Charity in Paris (no. 3031) and says Laurentin printed parts of it. The manuscript itself was not consulted for this page.",
         "sources": [
-          "kofpb-catechism",
+          "aladel-1880",
+          "lipinski-2024",
+          "frwiki-medaille",
           "amm-story",
-          "wiki-fr-rue-du-bac",
+          "dirvin-1958",
           "wiki-en-medal"
         ]
       },
@@ -116,9 +126,10 @@
         "when": "3 June 1842",
         "who": "Tribunal of the Cardinal Vicar; Cardinal Costantino Patrizi, Vicar-General of Gregory XVI",
         "status": "adjacent",
-        "outcome": "The one completed canonical trial in this dossier judged something else, in another city, twelve years later. Alphonse Ratisbonne reported a vision of the Virgin 'as on the medal' at Sant'Andrea delle Fratte in Rome on 20 January 1842 while wearing a Miraculous Medal; after a canonical process, Patrizi's decree of 3 June 1842 declared his instantaneous conversion a true and outstanding miracle wrought by God through the intercession of the Blessed Virgin. It is a judgment on that Roman event of 1842 and on nothing else. It says nothing about what Catherine Labouré reported seeing in Paris in 1830, and devotional literature that cites it as Rome's approval of the rue du Bac account is moving a verdict from one object to another.",
+        "outcome": "The one completed canonical trial of a reported vision in this dossier judged something else, in another city, twelve years later. Alphonse Ratisbonne reported a vision of the Virgin 'as on the medal' at Sant'Andrea delle Fratte in Rome on 20 January 1842 while wearing a Miraculous Medal; after a canonical process, Patrizi's decree of 3 June 1842 declared his 'instantaneous and perfect conversion', in the wording printed in the 1880 edition of Aladel's book, 'a true and incontrovertible miracle, wrought by the most blessed and powerful God, through the intercession of the Blessed Virgin Mary'. It is a judgment on that Roman event of 1842 and on nothing else. It says nothing about what Catherine Labouré reported seeing in Paris in 1830, and devotional literature that cites it as Rome's approval of the rue du Bac account is moving a verdict from one object to another.",
         "sources": [
-          "miraclehunter-ratisbonne"
+          "miraclehunter-ratisbonne",
+          "aladel-1880"
         ]
       },
       {
@@ -145,7 +156,7 @@
         ]
       }
     ],
-    "note": "The Miraculous Medal is an approved devotion, and that is not the same as an approved apparition. Archbishop de Quélen authorised the medal in 1832; Leo XIII instituted its feast with a proper Office and Mass in 1894 and granted a canonical coronation in 1897; the seer was beatified in 1933 and canonized in 1947; the medal has been struck by the hundreds of millions with the Church's blessing for nearly two centuries. Anyone who says the medal is approved is right. What no authority has been found to have issued is a judgment on whether the apparitions Catherine Labouré reported in 1830 were supernatural. The diocesan inquiry of 1836 heard the case at one remove — she refused to appear and stayed anonymous until her death — and the accounts disagree on whether it concluded anything at all; the French Wikipedia synthesis says the apparitions have never been recognised as authentic at the end of a canonical process and calls the Church's recognition \"implicit\", which concedes in the same breath that no explicit one exists. This ladder therefore looks emptier than the devotion's standing would suggest, and the gap between the two is the finding, not an oversight: each rung records one authority, what it did, when, and about WHICH object, and the page adds them up into nothing."
+    "note": "The Miraculous Medal is an approved devotion, and that is not the same as an approved apparition. Archbishop de Quélen authorised the medal in 1832; Leo XIII instituted its feast with a proper Office and Mass in 1894 and granted a canonical coronation in 1897; the seer was beatified in 1933 and canonized in 1947; the medal has been struck by the hundreds of millions with the Church's blessing for nearly two centuries. Anyone who says the medal is approved is right. What no authority has been found to have issued is a judgment on whether the apparitions Catherine Labouré reported in 1830 were supernatural. The diocesan inquiry of 1836 heard the case at one remove — she was not heard and stayed anonymous until her death — and ended in a favourable report by its promoter, on which the archbishop never ruled; the French Wikipedia synthesis says the apparitions have never been recognised as authentic at the end of a canonical process and calls the Church's recognition \"implicit\", which concedes in the same breath that no explicit one exists. This ladder therefore looks emptier than the devotion's standing would suggest, and the gap between the two is the finding, not an oversight: each rung records one authority, what it did, when, and about WHICH object, and the page adds them up into nothing."
   },
   "events": [
     {
@@ -166,12 +177,13 @@
       "dateVerified": false,
       "place": "Paris, France",
       "title": "Catherine Labouré enters the seminary of the Daughters of Charity at the rue du Bac",
-      "text": "Having begun her postulancy at Châtillon-sur-Seine in January 1830, Catherine arrives about three months later at the seminary (novitiate) of the motherhouse, 140 rue du Bac, Paris — a house the Daughters of Charity had occupied since 1813 and whose chapel had been consecrated on 6 August 1815, the company itself having been suppressed in the Revolution and re-established under the Empire. She was one of several hundred sisters in the novitiate; the English Wikipedia dates her entry 21 April 1830, four days before the translation of St Vincent de Paul's relics.",
-      "dateNote": "The chapel's account gives the sequence ('three months after January 1830') but no day; the English Wikipedia gives 21 April 1830 for the start of the novitiate. The day is recorded from the tertiary source and stays flagged.",
+      "text": "Having begun her postulancy at Châtillon-sur-Seine in January 1830, Catherine arrives about three months later at the seminary (novitiate) of the motherhouse, 140 rue du Bac, Paris — a house the Daughters of Charity had occupied since 1813 and whose chapel had been consecrated on 6 August 1815, the company itself having been suppressed in the Revolution and re-established under the Empire. Joseph Dirvin's biography and the English Wikipedia both date her entry 21 April 1830, four days before the translation of St Vincent de Paul's relics.",
+      "dateNote": "Dirvin's biography gives 22 January 1830 for the start of the postulancy and 21 April for her arrival at the motherhouse; the English Wikipedia also gives 21 April. The chapel's site gives only the year. No act of the company was consulted, so the day stays flagged.",
       "sources": [
         "chapelle-catherine",
         "wiki-en-laboure",
-        "frwiki-chapelle"
+        "frwiki-chapelle",
+        "dirvin-1958"
       ]
     },
     {
@@ -180,10 +192,11 @@
       "dateVerified": true,
       "place": "Paris, France",
       "title": "The relics of St Vincent de Paul are translated to the rue de Sèvres",
-      "text": "A great procession carried the relics of St Vincent de Paul from Notre-Dame to the church of the Congregation of the Mission on the rue de Sèvres, with the archbishop, royal authorities, religious communities and the poor of Paris; Charles X attended. Vincent's tomb had been desecrated in the Revolution and his body hidden, and both Vincentian bodies — the Congregation of the Mission and the Daughters of Charity — had been suppressed and re-established: the translation is the moment the family's public standing was restored, four days after Catherine Labouré entered the novitiate down the road. Catherine is reported to have described a vision of the saint's heart in these days; that report reaches us through her confessor and her own later writings, and is recorded here as a report and not as an occurrence.",
+      "text": "A great procession carried the relics of St Vincent de Paul from Notre-Dame to the church of the Congregation of the Mission on the rue de Sèvres, with the archbishop, royal authorities, religious communities and the poor of Paris; Dirvin's biography says Charles X and the royal family attended the vespers at Notre-Dame from which it set out. Vincent's tomb had been desecrated in the Revolution and his body hidden, and both Vincentian bodies — the Congregation of the Mission and the Daughters of Charity — had been suppressed and re-established: the translation is the moment the family's public standing was restored, four days after Catherine Labouré entered the novitiate down the road. Catherine is reported to have described a vision of the saint's heart in these days; that report reaches us through her confessor and her own later writings, and is recorded here as a report and not as an occurrence.",
       "sources": [
         "congregatio-relics-1830",
-        "wiki-en-laboure"
+        "wiki-en-laboure",
+        "dirvin-1958"
       ]
     },
     {
@@ -205,7 +218,7 @@
       "dateNote": "The three days of fighting are 27–29 July 1830, following the ordinances of 26 July; Charles X abdicated on 2 August and Louis-Philippe was proclaimed on 9 August.",
       "place": "Paris, France",
       "title": "The July Revolution — and the archbishop's palace is sacked",
-      "text": "Charles X's restrictive ordinances of 26 July brought Paris into the street: three days of fighting from 27 to 29 July ended the Bourbon restoration and put Louis-Philippe on the throne. On 29 July the crowd sacked the archbishop's palace beside Notre-Dame. This is eight days after the first reported apparition and four months before the medal vision, and it is the political weather of both. It is recorded as the setting, not as a cause and not as a corroboration; no source cited here connects the revolution to what Catherine Labouré reported.",
+      "text": "Charles X's restrictive ordinances of 26 July brought Paris into the street: three days of fighting from 27 to 29 July ended the Bourbon restoration and put Louis-Philippe on the throne. On 29 July the crowd sacked the archbishop's palace beside Notre-Dame. This is ten days after the first reported apparition and four months before the medal vision, and it is the political weather of both. It is recorded as the setting, not as a cause and not as a corroboration; no source cited here connects the revolution to what Catherine Labouré reported.",
       "sources": [
         "britannica-july-revolution",
         "limouzin-1964"
@@ -240,14 +253,34 @@
       "year": 1831,
       "date": "1831-01-30",
       "dateVerified": false,
-      "dateNote": "The English Wikipedia gives 30 January 1831 for her vows; no primary act of the company was reachable from this session.",
+      "dateNote": "The French and English Wikipedias give 30 January 1831 for her vows; Dirvin's biography dates her first vows 1 May 1835 and puts only her move to Enghien in early 1831. No primary act of the company was consulted.",
       "place": "Paris, France",
       "title": "Catherine Labouré takes her vows and disappears into forty years of obscurity",
-      "text": "Two months after the last reported apparition, Catherine took her vows and was sent to the Hospice d'Enghien at Reuilly, on the other side of Paris, to serve the elderly poor — where she stayed for the rest of her life. She never appeared as the seer: her confessor Aladel refused even the archbishop's request to interview her for the 1836 inquiry, and the pamphlet that made the medal famous named her only as an anonymous nun. The anonymity is not incidental to this record. It is the reason every descriptive statement about 1830 passes through Aladel or through her own writings made years later at a confessor's order.",
+      "text": "Two months after the medal vision, on the dating the French and English Wikipedias give, Catherine took her vows; early in 1831 she was sent to the Hospice d'Enghien at Reuilly, on the other side of Paris, to serve the elderly poor — where she stayed for the rest of her life. She never appeared as the seer: she was not heard by the 1836 inquiry — the French Wikipedia says Aladel refused the archbishop's request to interview her, while Aladel's testimony there was that she had refused — and the pamphlet that made the medal famous named her only as an anonymous nun. The anonymity is not incidental to this record. It is the reason every descriptive statement about 1830 passes through Aladel or through her own writings made years later at a confessor's order.",
       "sources": [
         "wiki-en-laboure",
         "frwiki-medaille",
-        "chapelle-catherine"
+        "chapelle-catherine",
+        "frwiki-laboure",
+        "dirvin-1958",
+        "lipinski-2024"
+      ],
+      "dateClaims": [
+        {
+          "year": 1831,
+          "sources": [
+            "frwiki-laboure",
+            "wiki-en-laboure"
+          ],
+          "by": "The French and English Wikipedias: vows on 30 January 1831"
+        },
+        {
+          "year": 1835,
+          "sources": [
+            "dirvin-1958"
+          ],
+          "by": "Dirvin's biography: first vows on 1 May 1835, four years after the move to Enghien"
+        }
       ]
     },
     {
@@ -269,7 +302,7 @@
       "dateNote": "ENAP, working from the daily bulletins of the Gazette des tribunaux, gives 26 March to 30 September 1832 and more than 18,400 deaths in Paris; a footnote in the French Wikipedia article rounds the toll to 20,000. The disagreement is recorded, not resolved.",
       "place": "Paris, France",
       "title": "Cholera reaches Paris",
-      "text": "The epidemic ran from 26 March to 30 September 1832 and killed more than 18,400 people in a city of some 786,000 — 12,733 of them in April alone, and 814 on the worst single day. The Daughters of Charity nursed through it, and it is into this that the first medals were distributed in June. The coincidence is part of why the medal spread as fast as it did; it is not evidence about the medal, and the entries keep the two apart.",
+      "text": "The epidemic ran from 26 March to 30 September 1832 and killed more than 18,400 people in Paris. The Daughters of Charity nursed through it, and it is into this that the first medals were distributed in June. The coincidence is part of why the medal spread as fast as it did; it is not evidence about the medal, and the entries keep the two apart.",
       "sources": [
         "enap-cholera-1832",
         "frwiki-medaille"
@@ -281,12 +314,15 @@
       "dateVerified": true,
       "place": "Paris, France",
       "title": "First medals struck and distributed amid the cholera epidemic",
-      "text": "After Fr Aladel obtained the authorization of Archbishop Hyacinthe-Louis de Quélen, the goldsmith Adrien Vachette strikes the first medals; the Daughters of Charity begin distributing them in June 1832, as a cholera epidemic kills over 20,000 in Paris. Details differ across sources: the chapel's site says 2,000 first medals distributed in June; the 1911 Catholic Encyclopedia dates the first striking 30 June 1832; Polistena's scholarly study records an order of 20,000 medals placed with Vachette in May 1832, delayed by the epidemic.",
-      "dateNote": "Month secure; the exact day (30 June per the Catholic Encyclopedia) and first batch size (1,500–2,000 per source) disagree across sources.",
+      "text": "After Fr Aladel obtained the authorization of Archbishop Hyacinthe-Louis de Quélen, the goldsmith Adrien Vachette strikes the first medals; the Daughters of Charity begin distributing them in June 1832, during the cholera epidemic. Details differ across sources: the 1911 Catholic Encyclopedia dates the first striking 30 June 1832; Dirvin's biography says the first 2,000 medals were delivered that day, and a 2024 article by three Vincentian scholars says 1,500 were struck; Polistena's scholarly study records an order of 20,000 medals placed with Vachette in May 1832, delayed by the epidemic.",
+      "dateNote": "Month secure. The Catholic Encyclopedia, Dirvin and the 2024 article all give 30 June; the size of the first batch (1,500 or 2,000) differs between the last two.",
       "sources": [
         "chapelle-medaille",
         "cath-enc-1911",
-        "polistena-2012"
+        "polistena-2012",
+        "dirvin-1958",
+        "lipinski-2024",
+        "frwiki-medaille"
       ]
     },
     {
@@ -307,9 +343,9 @@
       "date": "1835",
       "dateVerified": false,
       "place": "Paris, France",
-      "title": "Mass diffusion — the people of Paris name the medal 'miraculous'",
-      "text": "Reported cures and conversions drive explosive demand: the chapel's account counts over 500,000 medals by autumn 1834 and over a million worldwide in 1835; the French Wikipedia, citing the historian Yves Chiron (2007), gives over 500,000 distributed by February 1834, more than ten million struck within seven years, and a thousand million passed by 1876; Polistena records some twenty million made in 1837 alone by Vachette and other Paris and Lyon goldsmiths. Every figure here belongs to whoever published it and none is adopted as this dataset's own. The popular renaming is recorded by the chapel's site: 'the people of Paris call the medal miraculous' — a popular attribution, not a canonical title, and one the French Wikipedia glosses as pointing at the medal's reported ORIGIN in a vision rather than at any power in the object.",
-      "dateNote": "A diffusion process, not a dated event; 1835 is the chapel site's 'over a million worldwide' milestone.",
+      "title": "Mass diffusion — over a million medals, already called 'miraculous'",
+      "text": "Reported cures and conversions drive explosive demand: the chapel's account counts over 500,000 medals in 1834, over a million in 1835 and an estimated thousand million by 1876; the French Wikipedia, citing the historian Yves Chiron (2007), also gives over 500,000 distributed in 1834 and a thousand million passed by 1876, with more than ten million struck within seven years; Polistena records some twenty million made in 1837 alone by Vachette and other Paris and Lyon goldsmiths. Every figure here belongs to whoever published it and none is adopted as this dataset's own. The name is older than these totals: the French Wikipedia says the medal was already being called miraculous in February 1834. The chapel's site credits it to the people, who on hearing of cures and conversions 'then began to call it' the Miraculous Medal — a popular attribution, not a canonical title, and one the French Wikipedia glosses as pointing at the medal's reported ORIGIN in a vision rather than at any power in the object.",
+      "dateNote": "A diffusion process, not a dated event; 1835 is the chapel site's 'more than a million' milestone, not the date of the name.",
       "sources": [
         "chapelle-medaille",
         "polistena-2012",
@@ -319,13 +355,17 @@
     {
       "year": 1836,
       "date": "1836-02-16",
-      "dateVerified": false,
+      "dateVerified": true,
       "place": "Paris, France",
       "title": "Canonical inquiry of the archdiocese of Paris opens",
-      "text": "Archbishop de Quélen orders a diocesan investigation, directed by Vicar-General Quentin as promoter, opening (per the Vincentian-derived catechism used here) on 16 February 1836 and running through some nineteen sittings into July. It examined the seer's credibility (through Fr Aladel — Catherine refused to appear and stayed anonymous), the doctrinal content of the reported vision, the medal's extraordinary circulation (with the engraver's testimony), and attested cures and conversions. Its limits are contested between sources: devotional accounts (e.g. the Association of the Miraculous Medal) state the inquiry declared the medal of supernatural origin, while the detailed catechism account says the findings were favorable but the Archbishop pronounced no formal judgment and proceedings lapsed at his death in 1839; the French Wikipedia synthesis likewise notes no completed canonical trial ever declared the apparitions authentic.",
-      "dateNote": "The 16 February 1836 opening date and 19 sittings rest on a single devotional source drawing on 19th-century Vincentian accounts — not yet verified against archival records.",
+      "text": "Archbishop de Quélen orders a diocesan investigation into the origin and the effects of the medal, directed by Vicar-General Pierre Quentin as promoter. It opened on 16 February 1836 and ran into July, with at least nineteen sittings. Its chief witness was Fr Aladel; it also took the engraver's testimony and heard people who said they had been cured. Catherine Labouré was not heard, and the sources differ on who refused. The 1880 edition of Aladel's book says she refused to appear. In the record itself, as quoted in a 2024 article, Aladel testifies that she had been asked more than a year earlier, had refused, and now remembered almost nothing of the vision. The French Wikipedia says it was Aladel who refused the archbishop. The promoter concluded in his report that the medal 'must be of divine origin' (1880 edition); the archbishop pronounced no judgment, and the proceedings were abandoned at his death in 1839. In a circular of 15 December 1836 he urged the faithful to wear the medal; the 2024 article calls this its first official approval and notes that it does not mention the medal's origin. Some devotional accounts (e.g. the Association of the Miraculous Medal) say the inquiry itself declared the medal of supernatural origin; the French Wikipedia synthesis notes that no completed canonical trial ever declared the apparitions authentic.",
+      "dateNote": "The 1880 edition of Aladel's book and the opening entry of the record itself, as quoted in the 2024 article, both give 16 February 1836; the archbishop's order is dated the 12th. Dirvin's biography implies 11 February, calling the opening day the date of the first reported apparition at Lourdes twenty-two years later.",
       "sources": [
+        "aladel-1880",
+        "lipinski-2024",
         "kofpb-catechism",
+        "dirvin-1958",
+        "frwiki-medaille",
         "amm-story",
         "wiki-fr-rue-du-bac"
       ]
@@ -348,9 +388,10 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Roman canonical inquiry rules on the Ratisbonne conversion",
-      "text": "After a canonical process before the tribunal of the Cardinal Vicar, Cardinal Costantino Patrizi, Vicar-General of Gregory XVI, issues a decree declaring Ratisbonne's instantaneous conversion 'a true and outstanding miracle' wrought by God through the intercession of the Blessed Virgin Mary, and permitting publication of the acts — a formal Church judgment on this Roman event, separate from any ruling on the Paris apparitions themselves.",
+      "text": "After a canonical process before the tribunal of the Cardinal Vicar, Cardinal Costantino Patrizi, Vicar-General of Gregory XVI, issues a decree declaring Ratisbonne's instantaneous conversion 'a true and incontrovertible miracle' (as the 1880 edition of Aladel's book prints it) wrought by God through the intercession of the Blessed Virgin Mary, and permitting an account of it to be published — a formal Church judgment on this Roman event, separate from any ruling on the Paris apparitions themselves.",
       "sources": [
-        "miraclehunter-ratisbonne"
+        "miraclehunter-ratisbonne",
+        "aladel-1880"
       ]
     },
     {
@@ -360,7 +401,7 @@
       "dateNote": "Year from the French Wikipedia article on the chapel; the building records were not reachable from this session.",
       "place": "Paris, France",
       "title": "The chapel is enlarged for the crowds",
-      "text": "The motherhouse chapel, consecrated in 1815 and built for a private community of several hundred sisters, was enlarged by the architect Gallois to take the crowds the medal had brought. It is the first physical sign that a private novitiate chapel had become a pilgrimage site.",
+      "text": "The motherhouse chapel, consecrated in 1815 and built as the convent's private chapel, was enlarged by the architect Gallois to take the crowds the medal had brought. It is the first physical sign that a private novitiate chapel had become a pilgrimage site.",
       "sources": [
         "frwiki-chapelle"
       ]
@@ -371,7 +412,7 @@
       "dateVerified": true,
       "place": "Paris, France",
       "title": "Death of Catherine Labouré; her identity as the seer becomes known",
-      "text": "Catherine Labouré dies at the Enghien hospice in Reuilly, Paris, where she had served the elderly poor for 46 years. Her identity as the seer of 1830, kept between her and her confessors for most of her life (the French Wikipedia notes the secret began to leak from about 1855, and she spoke to her superior shortly before dying), becomes publicly known around her death.",
+      "text": "Catherine Labouré dies at the Enghien hospice in Reuilly, Paris, where she had served the elderly poor for more than forty years. Her identity as the seer of 1830, kept between her and her confessors for most of her life (the French Wikipedia notes the secret began to leak from about 1855, and she spoke to her superior shortly before dying), becomes publicly known around her death.",
       "sources": [
         "chapelle-catherine",
         "wiki-fr-rue-du-bac",
@@ -418,14 +459,15 @@
       "year": 1933,
       "date": "1933-03-21",
       "dateVerified": false,
-      "dateNote": "The day 21 March 1933 is widely given in devotional and encyclopedic accounts; no official process document was reachable from this session, and the repo has an open thread for it.",
-      "place": "Reuilly / rue du Bac, Paris",
+      "dateNote": "The French Wikipedia article on Catherine Labouré gives 21 March 1933, ahead of the beatification, without naming a source for the day. Dirvin gives no day and tells of the exhumation after the beatification of 28 May. No official document of the exhumation was consulted.",
+      "place": "Paris, France",
       "title": "The body is exhumed, and reported found intact",
-      "text": "Fifty-seven years after her burial, Catherine Labouré's coffin was opened at Reuilly before witnesses said to have included representatives of the archdiocese, the Daughters of Charity, the Congregation of the Mission and medical examiners. What those witnesses REPORTED was a body intact and supple. That report is the datable thing, and it is what this entry records; the dataset does not state that the body was incorrupt, which is a claim, nor that it was not. Later in the year the reliquary was placed in the rue du Bac chapel at the foot of the statue of the Virgin of the Globe, where it remains.",
+      "text": "Catherine Labouré's body was exhumed from the vault beneath the chapel at Reuilly, where it had lain since her burial. Dirvin's biography says the coffin was carried to the rue du Bac and opened there in the presence of Cardinal Verdier, archbishop of Paris, and a number of civil officials and doctors. What Dirvin and the Association of the Miraculous Medal REPORT is a body intact and supple. That report is the datable thing, and it is what this entry records; the dataset does not state that the body was incorrupt, which is a claim, nor that it was not. Later in the year the reliquary was placed in the rue du Bac chapel at the foot of the statue of the Virgin of the Globe, where it remains.",
       "sources": [
-        "wiki-en-laboure",
         "amm-story",
-        "frwiki-chapelle"
+        "frwiki-chapelle",
+        "frwiki-laboure",
+        "dirvin-1958"
       ]
     },
     {
@@ -433,12 +475,12 @@
       "date": "1933-05-28",
       "dateVerified": true,
       "place": "Rome, Italy",
-      "title": "Beatification of Catherine Labouré; her body exhumed the same year",
-      "text": "Pius XI beatifies Catherine Labouré on 28 May 1933, ten weeks after the exhumation at Reuilly. A beatification is a judgment about a person — her sanctity and her cult — and commentators have read it as implicit confirmation of her account; it is not a declaratory sentence on the apparitions, and no such sentence is on record.",
+      "title": "Beatification of Catherine Labouré",
+      "text": "Pius XI beatifies Catherine Labouré on 28 May 1933. A beatification is a judgment about a person — her sanctity and her cult — and commentators have read it as implicit confirmation of her account; it is not a declaratory sentence on the apparitions, and no such sentence is on record.",
       "sources": [
         "wiki-en-laboure",
         "amm-story",
-        "chapelle-catherine"
+        "aas-39-1947"
       ]
     },
     {
@@ -469,7 +511,7 @@
   "figures": [
     {
       "name": "Catherine Labouré",
-      "role": "Daughter of Charity; the reported seer of the 1830 rue du Bac apparitions. Remained publicly anonymous as the seer during her lifetime, serving the elderly poor at Reuilly for 46 years; beatified 1933, canonized 1947.",
+      "role": "Daughter of Charity; the reported seer of the 1830 rue du Bac apparitions. Remained publicly anonymous as the seer during her lifetime, serving the elderly poor at Reuilly for more than forty years; beatified 1933, canonized 1947.",
       "dates": "1806–1876",
       "country": "France",
       "sources": [
@@ -495,17 +537,19 @@
       "country": "France",
       "sources": [
         "polistena-2012",
-        "kofpb-catechism"
+        "kofpb-catechism",
+        "aladel-1880"
       ]
     },
     {
-      "name": "Quentin",
-      "role": "Vicar-General of Paris and promoter of the 1836 diocesan inquiry, which he directed through some nineteen sittings (per a devotional source drawing on 19th-century Vincentian accounts; biographical dates to verify).",
+      "name": "Pierre Quentin",
+      "role": "Vicar-General and promoter of the diocese of Paris. Directed the 1836 diocesan inquiry through at least nineteen sittings and concluded, in his report to the archbishop, in the medal's favour.",
       "country": "France",
-      "verified": false,
       "sources": [
-        "kofpb-catechism"
-      ]
+        "lipinski-2024",
+        "aladel-1880"
+      ],
+      "dates": "1766–1847"
     },
     {
       "name": "Adrien Vachette",
@@ -570,18 +614,19 @@
     "items": [
       {
         "title": "Approved for pilgrimage is not the same as approved as an apparition — and that is the Church's rule, not this page's",
-        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and art. 23 makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which art. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder says so in his own words and marks the rung favourable — Lourdes 1862 and La Salette 1851 are quoted verbatim, Fátima 1930 is cited to its pastoral letter. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
+        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and no. 23, in Part I, makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which no. 17, also in Part I, defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder on that apparition's page gives the ruling in the bishop's own words. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
         "sources": [
           "ddf-norms-2024"
         ]
       },
       {
         "title": "Reported apparition ≠ Church-certified apparition",
-        "text": "The 1830 rue du Bac apparitions are reported events, attested through Catherine Labouré via her confessor Aladel and her later written accounts. Church approval attached to the medal, the feast (1894) and the seer's canonization (1947); the French Wikipedia synthesis notes that no completed canonical trial ever formally declared the apparitions themselves authentic, while devotional sources describe the 1836 inquiry as recognizing the medal's supernatural origin. Both readings are recorded, attributed to their sources.",
+        "text": "The 1830 rue du Bac apparitions are reported events, attested through Catherine Labouré via her confessor Aladel and her later written accounts. Church approval attached to the medal, the feast (1894) and the seer's canonization (1947); the French Wikipedia synthesis notes that no completed canonical trial ever formally declared the apparitions themselves authentic, while some devotional sources describe the 1836 inquiry as recognizing the medal's supernatural origin. That was the conclusion of its promoter's report; the archbishop pronounced no judgment on it.",
         "sources": [
           "wiki-fr-rue-du-bac",
           "amm-story",
-          "kofpb-catechism"
+          "kofpb-catechism",
+          "aladel-1880"
         ]
       },
       {
@@ -601,18 +646,21 @@
       },
       {
         "title": "'Miraculous' is a popular name, not a canonical verdict",
-        "text": "The medal was struck in 1832 as the 'medal of the Immaculate Conception'; the chapel's own account records that it was the people of Paris who began calling it 'miraculous' amid reported cures and conversions. The name records popular devotion; each attributed miracle claim stands or falls on its own evidence and, where it exists, its own Church judgment.",
+        "text": "The medal was struck in 1832 as the 'medal of the Immaculate Conception'; the chapel's own account records that it was the people who began calling it 'miraculous' amid reported cures and conversions. The name records popular devotion; each attributed miracle claim stands or falls on its own evidence and, where it exists, its own Church judgment.",
         "sources": [
           "chapelle-medaille",
-          "cath-enc-1911"
+          "cath-enc-1911",
+          "aladel-1880"
         ]
       },
       {
         "title": "A reported cure ≠ a recognized miracle",
-        "text": "Two things attached to a miracle claim are datable and only these are in this chronology. The ACCOUNT: that a cure or conversion was REPORTED, by whom, and when the report is first attested — Aladel's pamphlet of 1834 is the type case, and the events that carry such material name the reporter, never a beneficiary. The RECOGNITION ACT: a dated Church judgment with a document, of which there is exactly one here, Cardinal Patrizi's decree of 3 June 1842 — and that decree concerns Ratisbonne's conversion at Rome, not the medal and not the Paris apparitions. A cure claimed for the medal with no named reporter and no Church act is not in this dataset at all.",
+        "text": "Two things attached to a miracle claim are datable and only these are in this chronology. The ACCOUNT: that a cure or conversion was REPORTED, by whom, and when the report is first attested — Aladel's pamphlet of 1834 is the type case, and the events that carry such material name the reporter, never a beneficiary. The RECOGNITION ACT: a dated Church judgment with a document. Cardinal Patrizi's decree of 3 June 1842 is one, and it concerns Ratisbonne's conversion at Rome, not the medal and not the Paris apparitions. The miracles Rome approved in Catherine Labouré's cause, in 1933 and 1946, are others; they concern cures credited to her intercession, and not the medal either. A cure claimed for the medal with no named reporter and no Church act is not in this dataset at all.",
         "sources": [
           "aladel-notice-1834",
-          "miraclehunter-ratisbonne"
+          "miraclehunter-ratisbonne",
+          "aas-25-1933",
+          "aas-39-1947"
         ]
       }
     ]
@@ -623,7 +671,7 @@
       "title": "Les Apparitions et la Médaille",
       "url": "https://www.chapellenotredamedelamedaillemiraculeuse.com/apparitions-et-medaille/",
       "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
-      "publisherNote": "The chapel's own site (Daughters of Charity) — the devotion's primary institutional voice; sympathetic by nature.",
+      "publisherNote": "The chapel's own site (Daughters of Charity) — the devotion's primary institutional voice; sympathetic by nature. The chapel has since rewritten its site and moved it to medaillemiraculeuse.org, where this address redirects; the present text was read on 26 December 2026.",
       "type": "web"
     },
     {
@@ -631,7 +679,7 @@
       "title": "Nuit du 18 juillet 1830",
       "url": "https://www.chapellenotredamedelamedaillemiraculeuse.com/apparitions-et-medaille/nuit-du-18-juillet-1830/",
       "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
-      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature.",
+      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature. The chapel has since rewritten its site and moved it to medaillemiraculeuse.org, where this address redirects; the present text was read on 26 December 2026.",
       "type": "web"
     },
     {
@@ -639,7 +687,7 @@
       "title": "27 novembre 1830",
       "url": "https://www.chapellenotredamedelamedaillemiraculeuse.com/apparitions-et-medaille/27-novembre-1830/",
       "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
-      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature.",
+      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature. The chapel has since rewritten its site and moved it to medaillemiraculeuse.org, where this address redirects; the present text was read on 26 December 2026.",
       "type": "web"
     },
     {
@@ -647,7 +695,7 @@
       "title": "Décembre 1830",
       "url": "https://www.chapellenotredamedelamedaillemiraculeuse.com/apparitions-et-medaille/decembre-1830/",
       "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
-      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature.",
+      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature. The chapel has since rewritten its site and moved it to medaillemiraculeuse.org, where this address redirects; the present text was read on 26 December 2026.",
       "type": "web"
     },
     {
@@ -655,7 +703,7 @@
       "title": "La Médaille Miraculeuse",
       "url": "https://www.chapellenotredamedelamedaillemiraculeuse.com/apparitions-et-medaille/medaille-miraculeuse/",
       "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
-      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature.",
+      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature. The chapel has since rewritten its site and moved it to medaillemiraculeuse.org, where this address redirects; the present text was read on 26 December 2026.",
       "type": "web"
     },
     {
@@ -663,7 +711,7 @@
       "title": "Catherine Labouré",
       "url": "https://www.chapellenotredamedelamedaillemiraculeuse.com/histoire-dune-famille/catherine-laboure/",
       "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
-      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature.",
+      "publisherNote": "The chapel's own site — the devotion's primary institutional voice; sympathetic by nature. The chapel has since rewritten its site and moved it to medaillemiraculeuse.org, where this address redirects; the present text was read on 26 December 2026.",
       "type": "web"
     },
     {
@@ -695,7 +743,7 @@
       "title": "The Miraculous Medal — A Short Catechism",
       "url": "https://www.kofpb.org/2023/11/27/the-miraculous-medal-a-short-catechism/",
       "publisher": "Knights of Columbus council site",
-      "publisherNote": "Devotional catechism reproducing detail from 19th-century Vincentian accounts (the 1836 inquiry's opening date, sittings, evidence classes, and its lack of a pronounced judgment) — sympathetic perspective; archival verification pending.",
+      "publisherNote": "Devotional catechism that excerpts the 1880 English edition of Aladel's book, including its passage on the 1836 inquiry — sympathetic perspective; the edition itself is cited here directly.",
       "type": "web"
     },
     {
@@ -799,7 +847,7 @@
       "title": "Miraculous Medal",
       "url": "https://en.wikipedia.org/wiki/Miraculous_Medal",
       "publisher": "Wikipedia (English)",
-      "publisherNote": "Crowd-edited tertiary source, cited for two things the French article does not carry: the two conclusions it attributes to the 1836 inquiry — that the medal was of supernatural origin and that the wonders worked through it were genuine — and Leo XIII's grant of a canonical coronation in 1897. The first flatly contradicts the detailed nineteenth-century account this dataset also cites, which says no judgment followed; the contradiction is recorded on the rung, not resolved. Notably, the article nowhere says the apparitions were approved.",
+      "publisherNote": "Crowd-edited tertiary source, cited for Leo XIII's grant of a canonical coronation in 1897 and because it carries the strong reading of the 1836 inquiry. Its information box lists an 1836 'approval' by Archbishop de Quélen, but the only support given is a quotation from Dirvin's biography about the inquiry's conclusions; no act of the archbishop is cited.",
       "type": "encyclopedia"
     },
     {
@@ -808,6 +856,54 @@
       "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html",
       "publisher": "Dicastery for the Doctrine of the Faith, Holy See",
       "publisherNote": "The Church's current procedure for judging reported apparitions, in force since 19 May 2024; its art. 27 entirely replaces the norms of 25 February 1978. Read in full for this dataset. Cited here for the rule it states rather than for anything it decides about this case: it is not applied retroactively, and no case in this chronology was judged under it.",
+      "type": "official"
+    },
+    {
+      "id": "aladel-1880",
+      "title": "The Miraculous Medal: Its Origin, History, Circulation, Results (English edition of 1880)",
+      "url": "https://www.gutenberg.org/cache/epub/44231/pg44231.txt",
+      "publisher": "Jean-Marie Aladel CM / Project Gutenberg",
+      "publisherNote": "Vincentian book, enlarged after Aladel's death (1865) — an in-house and devotional source. Cited for its account of the 1836 inquiry, which separates the promoter's report from the missing judgment, for the December 1836 circular and for its wording of the 1842 Ratisbonne decree.",
+      "type": "book"
+    },
+    {
+      "id": "lipinski-2024",
+      "title": "Michał Lipiński, Adam Sejbuk, Szczepan Szpoton, 'Początek publicznej recepcji objawień Matki Bożej przy rue du Bac w 1830 roku we Francji i na ziemiach polskich', Nasza Przeszłość 142 (2024), pp. 239–265",
+      "url": "https://ojs.academicon.pl/np/article/download/9283/9754/27379",
+      "publisher": "Nasza Przeszłość",
+      "publisherNote": "Journal article in Polish by three Vincentian priests — scholarly but in-house. It works from the manuscript record of the 1836 inquiry (Archives des Filles de la Charité, Paris, no. 3031) and quotes Aladel's testimony in French.",
+      "type": "academic"
+    },
+    {
+      "id": "dirvin-1958",
+      "title": "Saint Catherine Labouré of the Miraculous Medal",
+      "url": "https://www.ewtn.com/catholicism/library/saint-catherine-laboure-of-the-miraculous-medal-5307",
+      "publisher": "Joseph I. Dirvin CM (1958) / EWTN Library",
+      "publisherNote": "Biography by a Vincentian priest, openly devotional in tone — sympathetic perspective. Cited for dates and circumstances of her life; its account of the 1836 inquiry reports the conclusions and does not mention that the archbishop gave no judgment.",
+      "type": "book"
+    },
+    {
+      "id": "frwiki-laboure",
+      "title": "Catherine Labouré — Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Catherine_Labour%C3%A9",
+      "publisher": "Wikipédia (fr)",
+      "publisherNote": "Tertiary source, cited for two dates only: the vows of 30 January 1831 and the exhumation of 21 March 1933.",
+      "type": "encyclopedia"
+    },
+    {
+      "id": "aas-25-1933",
+      "title": "Acta Apostolicae Sedis 25 (1933)",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf",
+      "publisher": "Holy See (vatican.va)",
+      "publisherNote": "The Holy See's official gazette, in Latin — a primary source. Cited for the decree of 13 February 1933 approving two miracles in Catherine Labouré's cause.",
+      "type": "official"
+    },
+    {
+      "id": "aas-39-1947",
+      "title": "Acta Apostolicae Sedis 39 (1947)",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-39-1947-ocr.pdf",
+      "publisher": "Holy See (vatican.va)",
+      "publisherNote": "The Holy See's official gazette, in Latin — a primary source. Cited for the decree on proceeding to Catherine Labouré's canonization, which records the beatification of 28 May 1933 and the approval of new miracles on 26 May 1946.",
       "type": "official"
     }
   ]
